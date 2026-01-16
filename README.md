@@ -1,50 +1,96 @@
-# Welcome to your Expo app 👋
+# Frontend Mobile — React Native (Expo)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Este proyecto corresponde al **frontend mobile** de la prueba técnica. Consume la API REST desarrollada en **Symfony 6** para listar libros y su rating promedio.
 
-## Get started
+---
 
-1. Install dependencies
+## 🧰 Tecnologías utilizadas
 
-   ```bash
-   npm install
-   ```
+* **React Native** con **Expo**
+* **Axios** para consumo de API
+* **React Hooks** (`useState`, `useEffect`)
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 📦 Requisitos previos
 
-In the output, you'll find options to open the app in a
+* Node.js >= 18
+* npm o yarn
+* Backend Symfony ejecutándose en la misma red local
+* Expo Go (si se prueba en celular real)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Por defecto, el backend debe estar disponible en la IP de tu máquina:
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+http://192.168.X.X:8000
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+> Reemplaza `192.168.X.X` por tu IP local real.
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+## ⚙️ Instalación
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+1. Entrar a la carpeta del frontend mobile:
 
-## Join the community
+```bash
+cd mobile_books_reviews
+```
 
-Join our community of developers creating universal apps.
+2. Instalar dependencias:
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+npm install
+```
+
+---
+
+## 🔧 Configuración de entorno
+
+Crear el archivo **`.env`** en la raíz del proyecto:
+
+```env
+EXPO_PUBLIC_API_URL=http://192.168.X.X:8000/api
+```
+
+> Esta variable se usa para consumir el backend desde el servicio de libros.
+
+---
+
+## ▶️ Ejecutar el proyecto
+
+```bash
+npm start
+```
+
+Opciones de prueba:
+
+* **Celular real:** escanea el QR con Expo Go (mismo WiFi que la PC)
+* **Emulador Android:** presiona `a` en la consola de Expo
+* **Web preview:** presiona `w` en la consola de Expo
+
+---
+
+## 📡 Funcionalidad implementada
+
+### GET /api/books
+
+* Consume el endpoint del backend
+* Muestra:
+
+  * Título
+  * Autor
+  * Año de publicación
+  * Rating promedio
+* Botón para **refrescar** la lista
+* Manejo básico de errores (mensaje visible si falla la carga)
+
+---
+
+## 📹 Video de demostración
+
+El funcionamiento del frontend mobile se muestra en el video incluido en el README principal del repositorio (Google Drive / YouTube).
+
+---
+
+✅ **Este frontend cumple con los requerimientos mínimos solicitados para React Native en la prueba técnica.**
