@@ -90,7 +90,7 @@ Opciones de prueba:
 ## 📹 Video de demostración
 
 El funcionamiento del frontend mobile se muestra en el video incluido en el README principal del repositorio (Google Drive / YouTube).
-
+https://drive.google.com/file/d/1faDJvDvG__OiYH398h54c-eLDyC0tfhu/view?usp=sharing
 ---
 
 ✅ **Este frontend cumple con los requerimientos mínimos solicitados para React Native en la prueba técnica.**
